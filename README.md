@@ -1,19 +1,68 @@
-<!--윗배경-->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E34C26,10:DA5B0B,30:C6538C,75:3572A5,100:A371F7&height=100&section=header&text=&fontSize=0" width="100%"/>
+# 박정현 | Backend Developer
 
-<!--테크스펙-->
+**Java와 Spring Boot를 중심으로 개발합니다.**
 
+서비스의 데이터 흐름을 이해하고, 실패 상황까지 고려한 구조를 만드는 데 관심이 있습니다. 인증과 권한 관리, 파일 전송, 실시간 통신을 구현하며 기존 코드의 문제를 찾아 개선해 왔습니다.
 
-<!--스텟-->
-<a href="https://github.com/anuraghazra/github-readme-stats">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hinoky4693&layout=donut&show_icons=true&theme=material-palenight&hide_border=true&bg_color=20232a&icon_color=58A6FF&text_color=fff&title_color=58A6FF&count_private=true&exclude_repo=Face-Transfer-Application" width=38% />
-</a>    
-<a href="https://github.com/anuraghazra/github-readme-stats">
-  <img src="https://github-readme-stats.vercel.app/api?username=hinoky4693&show_icons=true&theme=material-palenight&hide_border=true&bg_color=20232a&icon_color=58A6FF&text_color=fff&title_color=58A6FF&count_private=true" width=56% />
-</a>
-<a href="https://github.com/ashutosh00710/github-readme-activity-graph">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=hinoky4693&theme=react-dark&bg_color=20232a&hide_border=true&line=58A6FF&color=58A6FF" width=94%/>
-</a>
+### Tech Stack
 
-<!--아랫배경-->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:E34C26,10:DA5B0B,30:C6538C,75:3572A5,100:A371F7&height=40&section=footer&text=&fontSize=0" width="100%"/>
+![Java](https://img.shields.io/badge/Java-323B45?style=flat-square)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring%20Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+| 영역 | 사용 경험 |
+| --- | --- |
+| Backend | Java, Spring Boot, Spring Security, JPA, MyBatis, REST API, WebSocket |
+| Data | MySQL, PostgreSQL, Oracle, Redis |
+| Infrastructure | Docker, AWS EC2, Nginx, Jenkins |
+| Additional | Kotlin, Android, React, TypeScript, Vue.js |
+
+## Featured Projects
+
+### 01. [SSAIREN](https://github.com/Pong0882/SSAIREN)
+**AI 기반 응급의료 지원 플랫폼** · SSAFY 팀 프로젝트
+
+구급대원의 현장 기록과 병원의 환자 인계를 지원하는 서비스입니다. 백엔드 인증 및 인가와 바디캠 영상 처리 기능을 중심으로 개발했습니다.
+
+- Spring Security와 JWT 기반 인증 및 사용자 유형별 권한 관리
+- Refresh Token 저장 방식을 DB에서 Redis로 변경하고, 재발급 시 불필요한 사용자 정보 DB 조회 제거
+- CameraX 기반 분할 녹화, 파일별 업로드 및 미전송 파일 재업로드
+- 병원 통계 API 및 웹 화면 개발 참여
+
+**Code & contributions:** [Redis 전환](https://github.com/Pong0882/SSAIREN/commit/8cf82950b62c410c56aa6e6a3739be602c0a86bf) · [재발급 로직 개선](https://github.com/Pong0882/SSAIREN/commit/b14c65130da0a0a251b6f308386443bf4daa89f1) · [바디캠 구현](https://github.com/Pong0882/SSAIREN/commit/bb070587dc5e5ee07040aa7c37596bfa3378edf3) · [Android 보조 모듈](https://github.com/hinoky4693/SSAIREN_module)
+
+### 02. Udong
+**동아리 운영 및 커뮤니케이션 플랫폼** · SSAFY 팀 프로젝트
+
+동아리와 행사별로 구성원이 소통하고 운영에 참여할 수 있는 서비스입니다.
+
+- 동아리 및 행사 채팅방 기능 개발
+- 구성원 참여 조건과 채팅방 접근 흐름 설계
+- 실시간 채팅 기능 개발 및 웹 화면 연동 참여
+
+팀 소스코드는 비공개로 유지합니다.
+
+### 03. DowaDream
+**MSA 기반 심부름 대행 플랫폼** · KOSTA 팀 프로젝트
+
+고객센터 서버를 담당하며 공지사항, FAQ, 문의 및 답변 기능을 개발했습니다.
+
+- 고객센터 REST API 설계 및 구현
+- HTTP Method와 공통 요청 경로 정리
+- Spring Cloud Gateway와 Eureka 기반 서비스 연동 경험
+
+**Repositories:** [CustomerCare](https://github.com/hinoky4693/CustomerCare) · [Gateway](https://github.com/hinoky4693/GateWayServer) · [Eureka](https://github.com/hinoky4693/EurekaServer)
+
+## Education & Certifications
+
+| 구분 | 내용 |
+| --- | --- |
+| 2025 | SSAFY Java 과정 (1,620시간) |
+| 2024 | KOSTA 클라우드 네이티브 애플리케이션 과정 (800시간) |
+| Awards | SSAFY 프로젝트 우수상(1등), 우수상(2등), KOSTA 우수훈련생상 |
+| Certificates | 정보처리기사, SQLD |
+
+[Algorithm practice](https://github.com/hinoky4693/Algorithm)
