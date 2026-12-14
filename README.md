@@ -50,7 +50,7 @@
 
 <br/>
 
-### 02. Udong
+### 02. [Udong](https://github.com/hinoky4693/Udong-Portfolio)
 **동아리 운영 및 커뮤니케이션 플랫폼** · SSAFY 팀 프로젝트
 
 동아리와 행사별로 구성원이 소통하고 운영에 참여할 수 있는 서비스입니다.
@@ -59,7 +59,8 @@
 - 구성원 참여 조건과 채팅방 접근 흐름 설계
 - 실시간 채팅 기능 개발 및 웹 화면 연동 참여
 
-팀 소스코드는 비공개로 유지합니다.
+**Repository**  
+[Udong-Portfolio](https://github.com/hinoky4693/Udong-Portfolio) — 팀원 동의하에 정리한 공개용 프로젝트 저장소입니다. 원본 팀 저장소는 비공개로 유지합니다.
 
 <br/>
 
