@@ -1,10 +1,10 @@
 # 박정현 | Java 백엔드 개발자
 
-Java와 Spring Boot로 웹 서비스를 개발합니다. 응급의료 지원 플랫폼에서는 영상 전송이 중단됐을 때 다시 보낼 파일을 구분했고, 동아리 운영 서비스에서는 같은 행사에 채팅방이 중복 생성되지 않도록 데이터 모델을 설계했습니다.
+Java와 Spring Boot로 회원 인증과 병원별 통계 API를 개발했습니다. 동아리 운영 서비스에서는 채팅방 중복 생성을 막기 위한 데이터 모델을 설계하고, 공유 캘린더에서 행사 참여 후 해당 채팅방으로 바로 이동할 수 있도록 연결했습니다.
 
-**[포트폴리오 PDF 보기](https://github.com/hinoky4693/hinoky4693/blob/main/portfolio/backend-portfolio.pdf)**　 /　 [알고리즘과 SQL 풀이](https://github.com/hinoky4693/Algorithm)
+**[백엔드 프로젝트 모음 PDF 6쪽](https://github.com/hinoky4693/hinoky4693/blob/main/portfolio/backend-portfolio.pdf)**　 /　 [알고리즘과 SQL 풀이](https://github.com/hinoky4693/Algorithm)
 
-## 프로젝트에서 해결한 문제
+## 설계와 검증 기록
 
 | 프로젝트 | 구현과 설계 기록 | 코드 |
 | --- | --- | --- |
